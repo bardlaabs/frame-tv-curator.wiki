@@ -11,5 +11,6 @@
 - [Optional Presence](Optional-Presence)
 - [Rotation and Schedules](Rotation-and-Schedules)
 - [Settings Reference](Settings-Reference)
+- [Sidecar Files](Sidecar-Files)
 - [TV Tab](TV-Tab)
 - [Troubleshooting](Troubleshooting)
