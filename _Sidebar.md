@@ -12,5 +12,6 @@
 - [Optional Presence](Optional-Presence)
 - [Discover](Discover)
 - [Optional Extras](Optional-Extras)
+- [AI Identification](AI-Identification)
 - [Sidecar Files](Sidecar-Files)
 - [Troubleshooting](Troubleshooting)
