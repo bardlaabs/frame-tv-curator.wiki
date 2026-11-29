@@ -12,6 +12,7 @@
 - [Optional Presence](Optional-Presence)
 - [Discover](Discover)
 - [Optional Extras](Optional-Extras)
+- [Voice and Alexa](Voice-and-Alexa)
 - [AI Identification](AI-Identification)
 - [Sidecar Files](Sidecar-Files)
 - [Troubleshooting](Troubleshooting)
